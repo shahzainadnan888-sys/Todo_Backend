@@ -11,3 +11,4 @@ wheels/
 
 # App data
 todos.json
+user.json
